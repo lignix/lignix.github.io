@@ -21,7 +21,7 @@
     "viewProjects": "See my projects",
     "contactMe": "Get in touch",
     "downloadCv": "Download my CV",
-    "location": "Based in Île-de-France and Normandy"
+    "location": "Le Vaudreuil (27) - Mobile in Rouen and Normandy (Driving license)"
   },
   "projects": {
     "title": "Projects",
@@ -60,7 +60,7 @@
     "other": "Other work",
     "items": {
       "wolters": {
-        "role": "Front-end developer intern",
+        "role": "Fullstack developer intern",
         "company": "Wolters Kluwer",
         "place": "Bois-Colombes",
         "period": "Mar – Jun 2025",
@@ -84,7 +84,7 @@
         "role": "IT manager (CSIE)",
         "company": "SNCF Voyageurs",
         "place": "Argenteuil",
-        "period": "Oct – Dec 2026",
+        "period": "Oct 2026 – Present",
         "bullets": [
           "Managed and tracked IT equipment, phones, printers and stock.",
           "Ran and developed internal applications and managed server access under security (SSI) rules.",
@@ -121,7 +121,7 @@
   },
   "contact": {
     "title": "Contact",
-    "text": "I’m looking for a fullstack or front-end role in Île-de-France, Normandy or fully remote. Email is the best way to reach me.",
+    "text": "I’m looking for a fullstack or front-end role in Normandy or fully remote. Email is the best way to reach me.",
     "github": "GitHub",
     "linkedin": "LinkedIn"
   },

@@ -7,7 +7,7 @@ import { defineRouting } from "next-intl/routing";
 // The switcher, the 404 page, the root redirect and the sitemap pick it up automatically.
 export const routing = defineRouting({
   locales: ["en", "fr"],
-  defaultLocale: "en",
+  defaultLocale: "fr",
 });
 
 export type Locale = (typeof routing.locales)[number];

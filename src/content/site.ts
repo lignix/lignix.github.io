@@ -40,6 +40,12 @@ export const projects: {
     image: { src: "/projects/yatai8.webp", width: 740, height: 416 },
   },
   {
+    id: "marketplace",
+    stack: ["Spring Boot", "React", "Microservices"],
+    links: [{ kind: "repo", href: "https://github.com/lignix/amazing-site-vente" }],
+    image: null,
+  },
+  {
     id: "readabilityRadar",
     stack: ["TypeScript"],
     links: [
@@ -54,12 +60,6 @@ export const projects: {
     links: [{ kind: "repo", href: "https://github.com/lignix/lights-remnants" }],
     image: { src: "/projects/lights-remnants.webp", width: 800, height: 447 },
   },
-  {
-    id: "marketplace",
-    stack: ["Spring Boot", "React", "Microservices"],
-    links: [{ kind: "repo", href: "https://github.com/lignix/amazing-site-vente" }],
-    image: null,
-  },
 ];
 
 export const experience = {
@@ -68,8 +68,8 @@ export const experience = {
 } as const;
 
 export const skills = {
-  frontend: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML/CSS"],
-  backend: ["Java", "C#", "Node.js", "PHP", "SQL"],
+  frontend: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Vue.js", "HTML/CSS"],
+  backend: ["Java (Spring Boot)", "C# (.NET)", "Node.js", "PHP", "SQL"],
   methods: ["OOP", "MVC", "Agile (Scrum)"],
   tools: ["Git", "VS Code", "IntelliJ", "Figma", "Notion", "Linear"],
 } as const;

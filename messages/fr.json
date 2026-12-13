@@ -21,7 +21,7 @@
     "viewProjects": "Voir mes projets",
     "contactMe": "Me contacter",
     "downloadCv": "Télécharger mon CV",
-    "location": "Basé en Île-de-France et en Normandie"
+    "location": "Le Vaudreuil (27) - Mobile sur Rouen et Normandie (Permis B)"
   },
   "projects": {
     "title": "Projets",
@@ -60,7 +60,7 @@
     "other": "Autres expériences",
     "items": {
       "wolters": {
-        "role": "Stagiaire développeur front-end",
+        "role": "Stagiaire Développeur Fullstack",
         "company": "Wolters Kluwer",
         "place": "Bois-Colombes",
         "period": "Mars – juin 2025",
@@ -84,7 +84,7 @@
         "role": "Responsable informatique (CSIE)",
         "company": "SNCF Voyageurs",
         "place": "Argenteuil",
-        "period": "Oct. – déc. 2026",
+        "period": "Oct 2026 – Présent",
         "bullets": [
           "Gestion et suivi des parcs informatiques, téléphoniques, des imprimantes et des stocks.",
           "Pilotage et développement d’applications internes, et gestion des accès serveurs selon les règles SSI.",
@@ -121,7 +121,7 @@
   },
   "contact": {
     "title": "Contact",
-    "text": "Je cherche un poste de développeur fullstack ou front-end en Île-de-France, en Normandie ou en télétravail complet. Le plus simple pour me joindre est l’e-mail.",
+    "text": "Je cherche un poste de développeur fullstack ou front-end en Normandie ou en télétravail complet. Le plus simple pour me joindre est l’e-mail.",
     "github": "GitHub",
     "linkedin": "LinkedIn"
   },
